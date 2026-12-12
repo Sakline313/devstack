@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
+import logoText from '../assets/logo-text.png';
 
 const navLinks = [
   { name: 'Home', href: '#home' },
@@ -28,18 +29,17 @@ const Navbar = () => {
             </button>
           </div>
 
-          {/* Left (Desktop) / Center (Mobile): Brand Logo + Name */}
+          {/* Left (Desktop) / Center (Mobile): Brand Logo Image */}
           <a
             href="#home"
             onClick={() => setActiveLink('Home')}
-            className="flex items-center gap-2.5"
+            className="flex items-center"
           >
-            <div className="w-8 h-8 rounded-lg brand-gradient-bg flex items-center justify-center text-white font-bold text-sm shadow-sm">
-              DS
-            </div>
-            <span className="font-bold text-xl tracking-tight text-gray-900">
-              Dev <span className="brand-gradient-text">Stack</span>
-            </span>
+            <img
+              src={logoText}
+              alt="Dev Stack Logo"
+              className="h-8 sm:h-9 w-auto object-contain"
+            />
           </a>
 
           {/* Center (Desktop): Nav Links */}
