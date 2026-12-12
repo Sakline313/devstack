@@ -2,7 +2,7 @@
 
 **Dev Stack Builder** is an interactive web application designed to help developers explore modern frontend, backend, database, language, styling, and DevOps technologies side-by-side and assemble their ideal project tech stack.
 
-🔗 **Live Demo:** [Dev Stack Builder on Vercel](https://devstack-two-pi.vercel.app/)
+🔗 **Live Demo:** [Dev Stack Builder on Vercel](https://devstackio-azure.vercel.app)
 
 ---
 
